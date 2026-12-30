@@ -1,7 +1,8 @@
-
 import pygame
 import random
 from PIL import Image, ImageSequence
+
+#You can run this program using pycharm and download additional python extensions using terminal
 
 # Initialize pygame
 pygame.init()
